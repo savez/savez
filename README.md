@@ -1,4 +1,4 @@
-# 👋 Ciao, sono Saverio Menin
+i# 👋 Ciao, sono Saverio Menin
 
 💻 **CTO & Software Architect**  
 Guido la visione tecnologica e realizzo soluzioni software complete ed end-to-end: dalla strategia e architettura fino al codice, DevOps e deployment.
@@ -30,7 +30,12 @@ Guido la visione tecnologica e realizzo soluzioni software complete ed end-to-en
 - 🗣️ [Presentazioni](https://slides.com/saveriom)  
 - 🤝 [LinkedIn](https://linkedin.com/in/saveriomenin/)  
 
-[![Sponsor savez](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/savez)
+
+> **Ti torna utile uno dei miei progetti open source?** (`ByeMoney`, `Fidelity`, `Bacco`, `LinkedinFormatter`, `Devbar`)
+
+> [![Offrimi una birra](https://img.shields.io/badge/Offrimi_una_birra_🍺-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/savez)
+
+> [![Sponsor savez](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/savez)
 
 
 ✨ _"Architettura, innovazione e sperimentazione: il software come strumento per creare valore reale."_
