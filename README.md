@@ -30,6 +30,7 @@ Guido la visione tecnologica e realizzo soluzioni software complete ed end-to-en
 - 🗣️ [Presentazioni](https://slides.com/saveriom)  
 - 🤝 [LinkedIn](https://linkedin.com/in/saveriomenin/)  
 
+[![Sponsor savez](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github)](https://github.com/sponsors/savez)
 
 
 ✨ _"Architettura, innovazione e sperimentazione: il software come strumento per creare valore reale."_
